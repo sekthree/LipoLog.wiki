@@ -46,7 +46,7 @@ Pressing **ENT** when Lipo Pack is selected will result in a popup menu. When in
 
 ![](https://static.rcgroups.net/forums/attachments/6/7/4/3/4/9/a10300669-66-POPUP.png)
 
-**Write Flight Log** - when highlighted and **ENT** is pressed any data that is available will be written to a log file. Currently no indication if logging was successful.
+**Write Flight Log** - when highlighted and **ENT** is pressed any data that is available will be written to a log file. Currently no indication if logging was successful. _**TO WRITE A LOG TELEMETRY MUST BE RECEIVING DATA. THIS ONLY OCCURS WHEN MULTIROTOR IS ARMED. FOR FC THAT PROVIDE FUEL(mah consumed), MULTIROTOR MUST STAY PLUGGED IN AT ALL TIMES!! FUEL IS RESET WHEN LIPO IS UNPLUGGED.**_
 
 
 ### MENU Screen:
