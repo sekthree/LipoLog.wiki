@@ -99,3 +99,15 @@ Navigation between options can be achieved by pressing + , - buttons.
 For what it's worth, using this data can help analyze lipo packs trend. I haven't fully delved into how to sort the data but to see an example i graphed the data i currently had.
 
 ![](https://static.rcgroups.net/forums/attachments/6/7/4/3/4/9/a10300788-92-BlueSteel-graph.JPG)
+
+* Pulse P = Pulse Graphene 4S, 1350mah, 95C
+* Rev F = Revelectric 4S, 1200mah, 70C
+* Rev H = Revelectric 4S, 1200mah, 70C
+* Rline I = Tattu R-Line 4S, 1300mah, 95C
+* Rline R = Tattu R-Line 4S, 1300mah, 75C
+* Rline J = Tattu R-Line 4S, 1300mah, 95C
+* Rline L = Tattu R-Line 4S, 1300mah, 75C
+* Tattu T = Tattu 4S, 1300mah, 75C
+* Tattu U = Tattu 4S, 1300mah, 75C
+* TNGY G = Turnigy Graphene 4S, 1300mah, 65C
+* TNGY N = Turnigy Graphene 4S, 1300mah, 65C
