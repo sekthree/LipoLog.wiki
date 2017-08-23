@@ -1,0 +1,1 @@
+Go to setup page
